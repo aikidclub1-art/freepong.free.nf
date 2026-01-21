@@ -1,0 +1,5 @@
+{
+  "name": "PixelSwift Image Tools",
+  "description": "A high-performance, client-side image processing suite for converting, compressing, cropping, and resizing images instantly in your browser.",
+  "requestFramePermissions": []
+}
